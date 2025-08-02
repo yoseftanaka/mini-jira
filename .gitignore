@@ -5,7 +5,7 @@ dist/
 wheels/
 *.egg-info
 
-dev.db
+data/
 
 .venv
 .env
